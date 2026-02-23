@@ -392,5 +392,2203 @@
     "vibrato_trombone_vibrato_f3_v1_1": "vibrato/Trombone_Vibrato_F3_v1_1.wav",
     "vibrato_trombone_vibrato_g2_v1_1": "vibrato/Trombone_Vibrato_G2_v1_1.wav",
     "vibrato_trombone_vibrato_g2_v1_2": "vibrato/Trombone_Vibrato_G2_v1_2.wav"
-  }
+  },
+  "noteMap": [
+    {
+      "note": "F1",
+      "sample": "buzz_trombone_buzz_f1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F1",
+      "sample": "sustain_trombone_sustain_f1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F1",
+      "sample": "sustain_trombone_sustain_f1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F1",
+      "sample": "buzz_trombone_buzz_f1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v2_5",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F1",
+      "sample": "sustain_trombone_sustain_f1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v3_5",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v3_6",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F1",
+      "sample": "short_trombone_short_f1_v3_7",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F1",
+      "sample": "sustain_trombone_sustain_f1_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F1",
+      "sample": "sustain_trombone_sustain_f1_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "F1",
+      "sample": "sustain_trombone_sustain_f1_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "F1",
+      "sample": "sustain_trombone_sustain_f1_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "F1",
+      "sample": "sustain_trombone_sustain_f1_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "G1",
+      "sample": "buzz_trombone_buzz_g1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G1",
+      "sample": "sustain_trombone_sustain_g1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G1",
+      "sample": "sustain_trombone_sustain_g1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G1",
+      "sample": "buzz_trombone_buzz_g1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G1",
+      "sample": "sustain_trombone_sustain_g1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G1",
+      "sample": "short_trombone_short_g1_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G1",
+      "sample": "sustain_trombone_sustain_g1_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G1",
+      "sample": "sustain_trombone_sustain_g1_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G1",
+      "sample": "sustain_trombone_sustain_g1_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "G1",
+      "sample": "sustain_trombone_sustain_g1_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "G1",
+      "sample": "sustain_trombone_sustain_g1_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "G1",
+      "sample": "sustain_trombone_sustain_g1_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A1",
+      "sample": "buzz_trombone_buzz_a1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A1",
+      "sample": "sustain_trombone_sustain_a1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A1",
+      "sample": "sustain_trombone_sustain_a1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A1",
+      "sample": "buzz_trombone_buzz_a1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A1",
+      "sample": "sustain_trombone_sustain_a1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A1",
+      "sample": "short_trombone_short_a1_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A1",
+      "sample": "sustain_trombone_sustain_a1_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A1",
+      "sample": "sustain_trombone_sustain_a1_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "A1",
+      "sample": "sustain_trombone_sustain_a1_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A1",
+      "sample": "sustain_trombone_sustain_a1_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A1",
+      "sample": "sustain_trombone_sustain_a1_v5_3",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A#1",
+      "sample": "buzz_trombone_buzz_as1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "buzz_trombone_buzz_as1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "vibrato_trombone_vibrato_as1_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "vibrato_trombone_vibrato_as1_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "vibrato_trombone_vibrato_as1_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#1",
+      "sample": "buzz_trombone_buzz_as1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v2_5",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#1",
+      "sample": "short_trombone_short_as1_v3_5",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v4_3",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A#1",
+      "sample": "sustain_trombone_sustain_as1_v5_3",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "C2",
+      "sample": "buzz_trombone_buzz_c2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C2",
+      "sample": "sustain_trombone_sustain_c2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C2",
+      "sample": "sustain_trombone_sustain_c2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C2",
+      "sample": "vibrato_trombone_vibrato_c2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C2",
+      "sample": "vibrato_trombone_vibrato_c2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C2",
+      "sample": "buzz_trombone_buzz_c2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C2",
+      "sample": "sustain_trombone_sustain_c2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C2",
+      "sample": "short_trombone_short_c2_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C2",
+      "sample": "sustain_trombone_sustain_c2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C2",
+      "sample": "sustain_trombone_sustain_c2_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "C2",
+      "sample": "sustain_trombone_sustain_c2_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "C2",
+      "sample": "sustain_trombone_sustain_c2_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "C2",
+      "sample": "sustain_trombone_sustain_c2_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "D2",
+      "sample": "buzz_trombone_buzz_d2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D2",
+      "sample": "sustain_trombone_sustain_d2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D2",
+      "sample": "sustain_trombone_sustain_d2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D2",
+      "sample": "vibrato_trombone_vibrato_d2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D2",
+      "sample": "vibrato_trombone_vibrato_d2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D2",
+      "sample": "buzz_trombone_buzz_d2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D2",
+      "sample": "sustain_trombone_sustain_d2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D2",
+      "sample": "short_trombone_short_d2_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D2",
+      "sample": "sustain_trombone_sustain_d2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D2",
+      "sample": "sustain_trombone_sustain_d2_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "D2",
+      "sample": "sustain_trombone_sustain_d2_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "D2",
+      "sample": "sustain_trombone_sustain_d2_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "D2",
+      "sample": "sustain_trombone_sustain_d2_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "D#2",
+      "sample": "buzz_trombone_buzz_ds2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#2",
+      "sample": "sustain_trombone_sustain_ds2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#2",
+      "sample": "sustain_trombone_sustain_ds2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#2",
+      "sample": "vibrato_trombone_vibrato_ds2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#2",
+      "sample": "vibrato_trombone_vibrato_ds2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#2",
+      "sample": "buzz_trombone_buzz_ds2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#2",
+      "sample": "sustain_trombone_sustain_ds2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#2",
+      "sample": "short_trombone_short_ds2_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#2",
+      "sample": "sustain_trombone_sustain_ds2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#2",
+      "sample": "sustain_trombone_sustain_ds2_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "D#2",
+      "sample": "sustain_trombone_sustain_ds2_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "D#2",
+      "sample": "sustain_trombone_sustain_ds2_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "D#2",
+      "sample": "sustain_trombone_sustain_ds2_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "F2",
+      "sample": "buzz_trombone_buzz_f2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F2",
+      "sample": "sustain_trombone_sustain_f2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F2",
+      "sample": "sustain_trombone_sustain_f2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F2",
+      "sample": "vibrato_trombone_vibrato_f2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F2",
+      "sample": "vibrato_trombone_vibrato_f2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F2",
+      "sample": "buzz_trombone_buzz_f2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F2",
+      "sample": "sustain_trombone_sustain_f2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F2",
+      "sample": "short_trombone_short_f2_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F2",
+      "sample": "sustain_trombone_sustain_f2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F2",
+      "sample": "sustain_trombone_sustain_f2_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "F2",
+      "sample": "sustain_trombone_sustain_f2_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "F2",
+      "sample": "sustain_trombone_sustain_f2_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "F2",
+      "sample": "sustain_trombone_sustain_f2_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "G2",
+      "sample": "buzz_trombone_buzz_g2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G2",
+      "sample": "sustain_trombone_sustain_g2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G2",
+      "sample": "sustain_trombone_sustain_g2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G2",
+      "sample": "vibrato_trombone_vibrato_g2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G2",
+      "sample": "vibrato_trombone_vibrato_g2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "G2",
+      "sample": "buzz_trombone_buzz_g2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G2",
+      "sample": "sustain_trombone_sustain_g2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G2",
+      "sample": "short_trombone_short_g2_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G2",
+      "sample": "sustain_trombone_sustain_g2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "G2",
+      "sample": "sustain_trombone_sustain_g2_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "G2",
+      "sample": "sustain_trombone_sustain_g2_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "G2",
+      "sample": "sustain_trombone_sustain_g2_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "G2",
+      "sample": "sustain_trombone_sustain_g2_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A2",
+      "sample": "buzz_trombone_buzz_a2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "sustain_trombone_sustain_a2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "sustain_trombone_sustain_a2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "vibrato_trombone_vibrato_a2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "vibrato_trombone_vibrato_a2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "vibrato_trombone_vibrato_a2_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A2",
+      "sample": "buzz_trombone_buzz_a2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A2",
+      "sample": "sustain_trombone_sustain_a2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A2",
+      "sample": "short_trombone_short_a2_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A2",
+      "sample": "sustain_trombone_sustain_a2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A2",
+      "sample": "sustain_trombone_sustain_a2_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "A2",
+      "sample": "sustain_trombone_sustain_a2_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "A2",
+      "sample": "sustain_trombone_sustain_a2_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A2",
+      "sample": "sustain_trombone_sustain_a2_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A#2",
+      "sample": "buzz_trombone_buzz_as2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "sustain_trombone_sustain_as2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "sustain_trombone_sustain_as2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "vibrato_trombone_vibrato_as2_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "vibrato_trombone_vibrato_as2_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "vibrato_trombone_vibrato_as2_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "A#2",
+      "sample": "buzz_trombone_buzz_as2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#2",
+      "sample": "sustain_trombone_sustain_as2_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#2",
+      "sample": "short_trombone_short_as2_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#2",
+      "sample": "sustain_trombone_sustain_as2_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "A#2",
+      "sample": "sustain_trombone_sustain_as2_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "A#2",
+      "sample": "sustain_trombone_sustain_as2_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "A#2",
+      "sample": "sustain_trombone_sustain_as2_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "A#2",
+      "sample": "sustain_trombone_sustain_as2_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C3",
+      "sample": "sustain_trombone_sustain_c3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C3",
+      "sample": "sustain_trombone_sustain_c3_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C3",
+      "sample": "vibrato_trombone_vibrato_c3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "C3",
+      "sample": "buzz_trombone_buzz_c3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v2_5",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C3",
+      "sample": "sustain_trombone_sustain_c3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C3",
+      "sample": "short_trombone_short_c3_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C3",
+      "sample": "sustain_trombone_sustain_c3_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "C3",
+      "sample": "sustain_trombone_sustain_c3_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "C3",
+      "sample": "sustain_trombone_sustain_c3_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "C3",
+      "sample": "sustain_trombone_sustain_c3_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "C3",
+      "sample": "sustain_trombone_sustain_c3_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D3",
+      "sample": "sustain_trombone_sustain_d3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D3",
+      "sample": "sustain_trombone_sustain_d3_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D3",
+      "sample": "vibrato_trombone_vibrato_d3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D3",
+      "sample": "buzz_trombone_buzz_d3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D3",
+      "sample": "sustain_trombone_sustain_d3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D3",
+      "sample": "short_trombone_short_d3_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D3",
+      "sample": "sustain_trombone_sustain_d3_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D3",
+      "sample": "sustain_trombone_sustain_d3_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "D3",
+      "sample": "sustain_trombone_sustain_d3_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "D3",
+      "sample": "sustain_trombone_sustain_d3_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "D3",
+      "sample": "sustain_trombone_sustain_d3_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v1_5",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#3",
+      "sample": "sustain_trombone_sustain_ds3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#3",
+      "sample": "sustain_trombone_sustain_ds3_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#3",
+      "sample": "vibrato_trombone_vibrato_ds3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v2_5",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v2_6",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v2_7",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#3",
+      "sample": "sustain_trombone_sustain_ds3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#3",
+      "sample": "short_trombone_short_ds3_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#3",
+      "sample": "sustain_trombone_sustain_ds3_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "D#3",
+      "sample": "sustain_trombone_sustain_ds3_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "D#3",
+      "sample": "sustain_trombone_sustain_ds3_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "D#3",
+      "sample": "sustain_trombone_sustain_ds3_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "D#3",
+      "sample": "sustain_trombone_sustain_ds3_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v1_3",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v1_4",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F3",
+      "sample": "sustain_trombone_sustain_f3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F3",
+      "sample": "sustain_trombone_sustain_f3_v1_2",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F3",
+      "sample": "vibrato_trombone_vibrato_f3_v1_1",
+      "loVel": 0,
+      "hiVel": 25
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v2_2",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v2_3",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v2_4",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F3",
+      "sample": "sustain_trombone_sustain_f3_v2_1",
+      "loVel": 26,
+      "hiVel": 50
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v3_2",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v3_3",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F3",
+      "sample": "short_trombone_short_f3_v3_4",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F3",
+      "sample": "sustain_trombone_sustain_f3_v3_1",
+      "loVel": 51,
+      "hiVel": 76
+    },
+    {
+      "note": "F3",
+      "sample": "sustain_trombone_sustain_f3_v4_1",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "F3",
+      "sample": "sustain_trombone_sustain_f3_v4_2",
+      "loVel": 77,
+      "hiVel": 101
+    },
+    {
+      "note": "F3",
+      "sample": "sustain_trombone_sustain_f3_v5_1",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "F3",
+      "sample": "sustain_trombone_sustain_f3_v5_2",
+      "loVel": 102,
+      "hiVel": 127
+    },
+    {
+      "note": "G3",
+      "sample": "sustain_trombone_sustain_g3_v2_1",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G3",
+      "sample": "sustain_trombone_sustain_g3_v2_2",
+      "loVel": 0,
+      "hiVel": 63
+    },
+    {
+      "note": "G3",
+      "sample": "sustain_trombone_sustain_g3_v5_1",
+      "loVel": 64,
+      "hiVel": 127
+    }
+  ]
 }
